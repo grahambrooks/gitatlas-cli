@@ -2,7 +2,7 @@
 name = "gitatlas"
 version = "2026.11.3"
 edition = "2024"
-rust-version = "1.100.0"
+rust-version = "1.100.1"
 description = "Multi-repo Git management CLI (companion to the gitatlas GUI)"
 authors = ["Graham"]
 
